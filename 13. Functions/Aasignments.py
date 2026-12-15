@@ -301,21 +301,197 @@ muliplication(10, 2)
 #---------------------------------------------------------SCOPE-----------------------------------------------------------------
 #_______________________________________________________________________________________________________________________________
 
-def add(a,b):
-    print(f"Addition = {a + b}")
-    print(f"Subtraction = {a - b}")
-    print(f"multiplication = {a * b}")
-    print(f"division = {a / b}")
+def welcome():
+    print("Welcom to python")
 
-add(45, 56)
+welcome()
+
+#_______________________________________________________________________________________________________________________________
+
+def greet(name):
+    print("Hello", name)
+
+greet("Devdutt")
+
+#_______________________________________________________________________________________________________________________________
+
+def show_number(number):
+    number += 1
+    print(number)
+
+show_number(6)
+
+#_______________________________________________________________________________________________________________________________
+
+def add(a,b):
+    print( a + b)
+
+add(9,10)
+
+#_______________________________________________________________________________________________________________________________
+
+def square(number):
+    print(number**2)
+
+square(3)
+
+#_______________________________________________________________________________________________________________________________
+
+def is_even(number):
+    if number % 2 == 0:
+        print(True)
+    else:
+        print(False)
+
+is_even(9)
+#_______________________________________________________________________________________________________________________________
+
+def get_full_name(first_name, last_name):
+    print(first_name, last_name)
+
+get_full_name("Devduttsinh", "Solanki")
+
+#_______________________________________________________________________________________________________________________________
+
+def introduce(name, city="Pune"):
+    print(name, city)
+
+introduce( "Devdutt")
+introduce("Devdutt", "Gandhinagar")
+
+#_______________________________________________________________________________________________________________________________
+
+def subtract(a, b):
+    print(a-b)
+
+subtract(10,4)
+
+#_______________________________________________________________________________________________________________________________
+
+def get_max_min(a, b):
+    print("larger value =", a, "Minimum value =", b)
+
+get_max_min(10,2)
+
+#_______________________________________________________________________________________________________________________________
+
+#---------------------------------------------------------INTERMEDIATE----------------------------------------------------------
+#_______________________________________________________________________________________________________________________________
+
+def calculate(a,b):
+    print("Addition:", a+b)
+    print("Subtraction:", a-b)
+    print("Multiplication:", a*b)
+    print("Division:", a/b)
+
+calculate(45,89)
 
 #_______________________________________________________________________________________________________________________________
 
 def count_digits(number):
-    count = 0
-    n = input("Enter the number: ")
-    for i in (n):
+    return len(str(number))
 
+print(count_digits(99876))
+
+#_______________________________________________________________________________________________________________________________
+
+def classify_number(number):
+    if number > 0:
+        print("Positive")
+    elif number == 0:
+        print("Zero")
+    else:
+        print("Negative")
+#_______________________________________________________________________________________________________________________________
+
+def calculate_total(price, quantity=1):
+    print("Total price =", price*quantity)
+
+calculate_total(100, 5)
+
+#_______________________________________________________________________________________________________________________________
+
+def create_email(username, domain="example.com"):
+    print(username,"=", domain)
+
+create_email("Devdutt", "devduttsinhsolanki@gmail.com")
+
+#_______________________________________________________________________________________________________________________________
+
+def format_name(first, last, uppercase=False):
+    if uppercase:
+        print(first.upper(),last.upper())
+
+format_name("Devduttsinh","Solanki", 0)
+
+#_______________________________________________________________________________________________________________________________
+
+def percentage(marks, total = 100):
+    print("Percentage =", (marks/total)*100)
+
+percentage(440, 500) 
+
+#_______________________________________________________________________________________________________________________________
+
+def convert_minutes(minutes, seconds_per_minute=60):
+    print("Total seconds =", minutes*seconds_per_minute)
+
+convert_minutes(56)
+
+#_______________________________________________________________________________________________________________________________
+
+def student_details(name, age, city):
+    print(name, age, city)
+
+student_details( age=28, city="Mumbai", name ="Ashish")
+
+#_______________________________________________________________________________________________________________________________
+
+def bill(items, quantity, price=100):
+    print("Bill Amount:", quantity*price)
+
+bill(items="Grocery",quantity=45, price = 300)
+
+#_______________________________________________________________________________________________________________________________
+
+def analyze_number(number):
+    print(number)
+
+    if number % 2 ==0:
+        print("Even")
+    else:
+        print("Odd")
+
+    print(len(str(number)))
+
+#_______________________________________________________________________________________________________________________________
+
+def calculate_stats(a, b, c):
+    if a > b and a > c and b > c:
+        print(a, "is the largest number.")
+        print(c, "is the smallest number")           
+    if a > b and a > c and c > b:
+        print(a, "is the largest number.")
+        print(b, "is the smallest number")
+    if b > a and b > c and a > c:
+        print(b, "is the largest number.")
+        print(c, "is the smallest number")
+    if b > a and b > c and c > a:
+        print(a, "is the largest number.")
+        print(a, "is the smallest number")
+    if c > b and c > a and b > a:
+        print(c, "is the largest number.")
+        print(a, "is the smallest number")
+    if c > b and c > a and a > b:
+        print(c, "is the largest number.")
+        print(b, "is the smallest number")
+
+    sum = a + b + c
+    print("Sum of three numbers = ", sum)
+        
+calculate_stats(10,20,30)
+
+#_______________________________________________________________________________________________________________________________
 
 
 

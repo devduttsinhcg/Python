@@ -62,14 +62,14 @@
 # a="hello "
 # print(a*10)
 
-number = int(input("Enter your number: "))
+# number = int(input("Enter your number: "))
 
-for i in range(2, number):
-    if number % i == 0:
-        print(f"{number} is not a prime number.")
-        break
-else:
-    print(f"{number} is a prime number.")    
+# for i in range(2, number):
+#     if number % i == 0:
+#         print(f"{number} is not a prime number.")
+#         break
+# else:
+#     print(f"{number} is a prime number.")    
 
 # #
 # name = input("Enter your name: ")
@@ -301,3 +301,145 @@ else:
 # for i in string:
 #     if i not in "aeiou":
 #         print(i, end="")    
+
+
+
+# def show(a, b=[]):
+#     b.append(a)
+#     return b
+
+# print(show(9))
+# print(show(9))
+# print(show(9))
+# print(show(9, []))
+# print(show(9))
+# print(show(9))
+
+
+# f = "hello"
+# x = type()
+
+# print(x)
+
+#___________________________________________________________________________________________________________________    
+
+# string = input("Enter the string: ")
+# ch = string.lower()
+# result = ""
+# for i in ch:
+#     if i == result:
+#         continue
+#     result = i    
+#     count = 0
+#     for j in ch:
+#         if j == i:
+#             count += 1
+#     print(f"{result}{count}", end="")
+
+#___________________________________________________________________________________________________________________    
+
+# string = input("Enter the string: ")
+
+# for i in range(1,len(string),2):
+#     if i == " ":
+#         continue
+#     print(string[i-1]*int(string[i]), end="")
+      
+#___________________________________________________________________________________________________________________    
+
+
+# i = 0
+# j = len(string)-1
+# flag = True
+# while i<j and flag:
+#     if string[i] == string[j]:
+#         i += 1
+#         j -= 1
+#     else:
+#         flag = False
+# if flag == True:
+#     print("Plaindrom")            
+# else:
+#     print("Not a Palindrome")
+
+#___________________________________________________________________________________________________________________    
+
+
+# string = "aaabbbbbaa"
+# count = 1
+# result = ""
+
+# for i in range(0,len(string)):
+#     if i < len(string)-1:
+#         if string[i] == string[i + 1]:
+#             count += 1
+#         else:
+#             result = (f"{string[i]}{count}")
+#             count = 1
+#             print(result, end="")    
+
+# N = int(input("Enter N: "))
+# for i in range(1, N + 1):
+#     for j in range(N - i):
+#         print(" ", end="")
+#     for k in range(2 * i - 1):
+#         print("*", end="")
+#     print()
+# for i in range(N - 1, 0, -1):
+#     for j in range(N - i):
+#         print(" ", end="")
+#     for k in range(2 * i - 1):
+#         print("*", end="")
+#     print()
+
+
+# name = "Devduttsinh Solanki"
+# y = name.upper() + "r"
+
+# print(y.index("r"))
+
+# x = 565
+# def gree():
+#     print(x)
+
+# (gree())
+    
+
+# string = "batman superman"
+# dictionary = {}
+
+# for i in string:
+#     count = 0
+#     for j in string:
+#         if i == j:
+#             count += 1
+#     dictionary[i] = count
+# print(dictionary)    
+# print()
+
+
+# alphabet = {}
+# count = 0
+# for i in range(97, 123):
+#     count += 1
+#     alphabet[chr(i)] = count
+# print(alphabet)    
+
+
+
+# anagram = dict(word1 = input("Enter the first word:"), word2 = input("Enter the second word:"))
+
+# count = 0
+# for i in anagram["word1"]:
+#     if i in anagram["word2"]:
+#         count += 1
+
+
+nums = [2, 7, 11, 15]
+target = 9
+
+for i in range(0,len(nums)):
+    for j in range(i+1, len(nums)):
+        if nums[i] + nums[j] == target:
+            print(i,j)
+
