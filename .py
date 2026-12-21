@@ -435,11 +435,29 @@
 #         count += 1
 
 
-nums = [2, 7, 11, 15]
-target = 9
+# nums = [2, 7, 11, 15]
+# target = 9
 
-for i in range(0,len(nums)):
-    for j in range(i+1, len(nums)):
-        if nums[i] + nums[j] == target:
-            print(i,j)
+# for i in range(0,len(nums)):
+#     for j in range(i+1, len(nums)):
+#         if nums[i] + nums[j] == target:
+#             print(i,j)
 
+# numbers = [12, 45, 23, 45, 67, 34, 67, 10]
+# highest = 0
+# second_highest = 0
+# for i in numbers:
+#     if i > highest:
+#         second_highest = highest
+#         highest = i
+# print(second_highest)        
+        
+        
+reader  = [{'product_id': 'P101', 'quantity': '3'}
+          {'product_id': 'P102', 'quantity': '2'}
+          {'product_id': 'P101', 'quantity': '5'}]
+new = {}
+for j in reader:
+    val = []
+    for k in j.values():
+        val.append(k)

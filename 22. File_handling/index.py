@@ -2,7 +2,7 @@
 #     for i in range(0,6):
 #         marks = int(input(f"Enter the marks of subject{i+1}: "))
 #         string = str(marks)
-#         file.write("Marks of subject" + str(i+1) + " = " + string + "\n")
+#         file.with("Marks of subject" + str(i+1) + " = " + string + "\n")
 
 # with open("demo/file2.txt", "r", encoding="utf-8") as file:
 #     total = 0
@@ -14,8 +14,8 @@
 #     five = total - best[0]
 #     percentage = (five/5)
 #     with open("demo/file2.txt", "a", encoding="utf-8") as file:
-#         file.write("Total marks =" + str(total)+"\n")
-#         file.write("Percentage =" + str(percentage))
+#         file.with("Total marks =" + str(total)+"\n")
+#         file.with("Percentage =" + str(percentage))
 
 
 
@@ -102,7 +102,7 @@
 #_____________________________________________________________________________________________
 
 # with open("demo/file2.txt", "r+", encoding="utf-8") as file:
-#     file.write("Devdutt")
+#     file.with("Devdutt")
 #     file.seek(0)
 #     print(file.read())
 
@@ -112,12 +112,12 @@
 #         print(char)
 
 # with open('demo/file3.txt', 'a+', encoding='utf-8') as file:
-#     file.write('\nJavascript')
+#     file.with('\nJavascript')
 #     file.seek(0)
 #     print(file.read())
 
 # with open('new.txt', 'x+', encoding='utf-8') as file:
-#     file.write('New file')
+#     file.with('New file')
 #     file.seek(0)
 #     print(file.read())
 
@@ -132,7 +132,7 @@
 # summary = f'Lines: {lines}\nWords: {words}\nCharacters: {characters}\n'
 
 # with open('demo/file2.txt', 'w', encoding='utf-8') as file:
-#     file.write(summary)
+#     file.with(summary)
 
 # print(summary, end='')
 
@@ -146,33 +146,63 @@
 # import csv
 
 # with open('output.csv', 'w', encoding='utf-8', newline='') as file:
-#     writer = csv.writer(file)
-#     writer.writerow(['name', 'marks'])
-#     writer.writerows([['Ravi', 80], ['Neha', 90]])
+#     withr = csv.withr(file)
+#     withr.withrow(['name', 'marks'])
+#     withr.withrows([['Ravi', 80], ['Neha', 90]])
 
-import csv
+# import csv
 
-with open('demo/file4.csv', 'r', encoding='utf-8', newline='') as file:
-    reader = csv.DictReader(file)
-    list1 = []
-    list2 = []
-    for i in reader:
-        dictionary = {}
+# with open('demo/file4.csv', 'r', encoding='utf-8', newline='') as file:
+#     reader = csv.DictReader(file)
+#     list1 = []
+#     list2 = []
+#     for i in reader:
+#         dictionary = {}
 
-        total = int(i["physics"]) + int(i["chemistry"]) + int(i["maths"]) + int(i["english"]) + int(i["computer science"])
-        average = total/5
+#         total = int(i["physics"]) + int(i["chemistry"]) + int(i["maths"]) + int(i["english"]) + int(i["computer science"])
+#         average = total/5
 
-        dictionary["Name"] = i["name"]
-        dictionary["Toatl"] = total
-        dictionary["Average"] = average
+#         dictionary["Name"] = i["name"]
+#         dictionary["Toatl"] = total
+#         dictionary["Average"] = average
 
-        list1.append(dictionary)
+#         list1.append(dictionary)
 
-        if average >= 80:
-            list2.append(i["name"])
+#         if average >= 80:
+#             list2.append(i["name"])
 
-    print(list1)
-    print("------------------------------------------------------------")    
-    print(list2)
+#     print(list1)
+#     print("------------------------------------------------------------")    
+#     print(list2)
+
+# import json
+
+# student = {'name': 'Neha', 'marks': 90, 'passed': True}
+# student1 = {'name': 'Nitu', 'marks': 30, 'passed': False}
+# with open('result.json', 'w', encoding='utf-8') as file:
+#     json.dump(student, file, indent=4, ensure_ascii=False)
+#     with open('result.json', 'a', encoding='utf-8') as file:
+#         json.dump(student1, file, indent=4, ensure_ascii=False)
 
 
+        
+    
+import json,csv
+
+with open ("file.json","r",encoding="UTF-8") as file:
+	data = json.load(file)
+	headers = []
+	rows = []
+
+	for i in data[0].keys():
+		headers.append(i)
+	for j in data:
+		val = []
+		for k in j.values():
+			val.append(k)
+		rows.append(val)
+		
+with open("file.csv","w",encoding="UTF-8") as file:
+	withr = csv.writer(file)
+	withr.writerow(headers)
+	withr.writerows(rows)
